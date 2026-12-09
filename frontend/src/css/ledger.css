@@ -1,0 +1,48 @@
+.sl-tx-list {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sl-tx-row {
+  background-color: #f7f2e7;
+  border: 1px solid #e8dfc8;
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.sl-tx-meta {
+  font-size: 12px;
+  color: #5b4d47;
+  margin: 2px 0 0;
+}
+
+.sl-tx-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sl-tx-amount {
+  font-weight: 800;
+  color: #4e342e;
+}
+
+.sl-link-edit {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6d4c41;
+}
+
+.sl-link-del {
+  font-size: 12px;
+  font-weight: 700;
+  color: #b91c1c;
+}
